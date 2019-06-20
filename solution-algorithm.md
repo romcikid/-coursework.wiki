@@ -79,6 +79,9 @@
 				}
  		} while (0);
 
+<dd>Ход выполнения метода:</dd>
+![1](https://github.com/romcikid/-coursework/blob/master/icons/1.PNG)
+
 
 <dt>2.	Подсчёт количества строк и символов, отличный от пробела</dt>
 <dd>Запускаем цикл.</dd>
